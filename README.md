@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Your greatest asset is your earning ability. Your greatest resource is your time. — Brian Tracy"
+> "Intelligence, imagination, and knowledge are essential resources, but only effectiveness converts them into results. — Peter Drucker"
 <!--END_SECTION:quote-->
 
 
