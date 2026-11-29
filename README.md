@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Intelligence, imagination, and knowledge are essential resources, but only effectiveness converts them into results. — Peter Drucker"
+> "Do not ignore the passion that burns in you. Spend time to discover your gift. — Steve Harvey"
 <!--END_SECTION:quote-->
 
 
