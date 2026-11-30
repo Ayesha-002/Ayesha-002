@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Do not ignore the passion that burns in you. Spend time to discover your gift. — Steve Harvey"
+> "My instinct is always to seek out challenges as opposed to avoiding them. — Josh Waitzkin"
 <!--END_SECTION:quote-->
 
 
