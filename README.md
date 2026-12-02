@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "My instinct is always to seek out challenges as opposed to avoiding them. — Josh Waitzkin"
+> "You don't get in life what you want; you get in life what you are. — Les Brown"
 <!--END_SECTION:quote-->
 
 
