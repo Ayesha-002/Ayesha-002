@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "You don't get in life what you want; you get in life what you are. — Les Brown"
+> "Dreams are the royal road to the unconscious. — Sigmund Freud"
 <!--END_SECTION:quote-->
 
 
