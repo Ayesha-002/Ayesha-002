@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Dreams are the royal road to the unconscious. — Sigmund Freud"
+> "A random act of kindness, no matter how small, can make a tremendous impact on someone else's life. — Roy T. Bennett"
 <!--END_SECTION:quote-->
 
 
