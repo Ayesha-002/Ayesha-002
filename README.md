@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "A random act of kindness, no matter how small, can make a tremendous impact on someone else's life. — Roy T. Bennett"
+> "If you change the way you look at things, the things you look at change. — Wayne Dyer"
 <!--END_SECTION:quote-->
 
 
