@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "If you change the way you look at things, the things you look at change. — Wayne Dyer"
+> "I can think of nothing less pleasurable than a life devoted to pleasure. — John D. Rockefeller"
 <!--END_SECTION:quote-->
 
 
