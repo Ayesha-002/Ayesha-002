@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "I can think of nothing less pleasurable than a life devoted to pleasure. — John D. Rockefeller"
+> "I am always doing that which I can not do, in order that I may learn how to do it. — Pablo Picasso"
 <!--END_SECTION:quote-->
 
 
