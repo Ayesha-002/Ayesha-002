@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "I am always doing that which I can not do, in order that I may learn how to do it. — Pablo Picasso"
+> "Fear of death is fear of the Unknown. — Adi Da Samraj"
 <!--END_SECTION:quote-->
 
 
