@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Fear of death is fear of the Unknown. — Adi Da Samraj"
+> "Poetry is written with tears, fiction with blood, and history with invisible ink. — Carlos Ruiz Zafon"
 <!--END_SECTION:quote-->
 
 
