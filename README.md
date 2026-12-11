@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Poetry is written with tears, fiction with blood, and history with invisible ink. — Carlos Ruiz Zafon"
+> "Nothing is really work unless you would rather be doing something else. — James Matthew Barrie"
 <!--END_SECTION:quote-->
 
 
