@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Nothing is really work unless you would rather be doing something else. — James Matthew Barrie"
+> ""
 <!--END_SECTION:quote-->
 
 
