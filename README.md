@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> ""
+> "Don't set your own goals by what other people make important. — Lolly Daskal"
 <!--END_SECTION:quote-->
 
 
