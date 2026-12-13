@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Don't set your own goals by what other people make important. — Lolly Daskal"
+> "The day is for honest men, the night for thieves. — Euripides"
 <!--END_SECTION:quote-->
 
 
