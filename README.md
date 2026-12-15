@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "The day is for honest men, the night for thieves. — Euripides"
+> "Receive without complaint, Work with fate. — Ming-Dao Deng"
 <!--END_SECTION:quote-->
 
 
