@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Your neighbor is the man who needs you. — Elbert Hubbard"
+> "Wrong turns are as important as right turns. More important, sometimes. — Richard Bach"
 <!--END_SECTION:quote-->
 
 
