@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Receive without complaint, Work with fate. — Ming-Dao Deng"
+> "Your neighbor is the man who needs you. — Elbert Hubbard"
 <!--END_SECTION:quote-->
 
 
