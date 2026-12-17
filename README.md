@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Wrong turns are as important as right turns. More important, sometimes. — Richard Bach"
+> "The only real mistake is the one from which we learn nothing. — Henry Ford"
 <!--END_SECTION:quote-->
 
 
