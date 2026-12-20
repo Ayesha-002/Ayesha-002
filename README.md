@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Guilt is perhaps the most painful companion of death. — Coco Chanel"
+> "Your first and foremost job as a leader is to take charge of your own energy and then help to orchestrate the energy of those around you. — Peter Drucker"
 <!--END_SECTION:quote-->
 
 
