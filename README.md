@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Your first and foremost job as a leader is to take charge of your own energy and then help to orchestrate the energy of those around you. — Peter Drucker"
+> "The hardest arithmetic to master is that which enables us to count our blessings. — Eric Hoffer"
 <!--END_SECTION:quote-->
 
 
