@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "The hardest arithmetic to master is that which enables us to count our blessings. — Eric Hoffer"
+> "You must be willing to do what others won't do, to have what others won't have. — Les Brown"
 <!--END_SECTION:quote-->
 
 
