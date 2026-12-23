@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "You must be willing to do what others won't do, to have what others won't have. — Les Brown"
+> "You can't let your failures define you. You have to let your failures teach you. — Barack Obama"
 <!--END_SECTION:quote-->
 
 
