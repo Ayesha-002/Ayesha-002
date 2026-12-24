@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "You can't let your failures define you. You have to let your failures teach you. — Barack Obama"
+> "Yesterday is history, tomorrow is a mystery, today is God's gift, that's why we call it the present. — Joan Rivers"
 <!--END_SECTION:quote-->
 
 
