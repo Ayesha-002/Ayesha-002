@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Yesterday is history, tomorrow is a mystery, today is God's gift, that's why we call it the present. — Joan Rivers"
+> "The two most powerful warriors are patience and time. — Leo Tolstoy"
 <!--END_SECTION:quote-->
 
 
