@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "The two most powerful warriors are patience and time. — Leo Tolstoy"
+> "Thinking is difficult, that's why most people judge. — Carl Jung"
 <!--END_SECTION:quote-->
 
 
