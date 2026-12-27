@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Thinking is difficult, that's why most people judge. — Carl Jung"
+> "Faith means believing the unbelievable. — Gilbert Chesterton"
 <!--END_SECTION:quote-->
 
 
