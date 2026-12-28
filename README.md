@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Faith means believing the unbelievable. — Gilbert Chesterton"
+> "Live in each season as it passes; breathe the air, drink the drink, taste the fruit, and resign yourself to the influence of the earth. — Henry David Thoreau"
 <!--END_SECTION:quote-->
 
 
