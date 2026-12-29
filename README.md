@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Live in each season as it passes; breathe the air, drink the drink, taste the fruit, and resign yourself to the influence of the earth. — Henry David Thoreau"
+> "People who bite the hand that feeds them usually lick the boot that kicks them. — Eric Hoffer"
 <!--END_SECTION:quote-->
 
 
