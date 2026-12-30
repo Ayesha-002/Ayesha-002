@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "People who bite the hand that feeds them usually lick the boot that kicks them. — Eric Hoffer"
+> "Only those who do nothing at all make no mistakes. — Unknown"
 <!--END_SECTION:quote-->
 
 
