@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Only those who do nothing at all make no mistakes. — Unknown"
+> "Life is to be fortified by many friendships. To love, and to be loved, is the greatest happiness of existence. — Sydney Smith"
 <!--END_SECTION:quote-->
 
 
