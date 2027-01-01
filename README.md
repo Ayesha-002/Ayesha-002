@@ -60,7 +60,7 @@
 
 ### 😂 Random Dev Quote
 <!--START_SECTION:quote-->
-> "Life is to be fortified by many friendships. To love, and to be loved, is the greatest happiness of existence. — Sydney Smith"
+> "If we have no peace, it is because we have forgotten that we belong to each other. — Mother Teresa"
 <!--END_SECTION:quote-->
 
 
